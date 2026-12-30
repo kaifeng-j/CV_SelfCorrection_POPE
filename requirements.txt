@@ -1,0 +1,6 @@
+accelerate==1.6.0
+modelscope==1.40.3
+numpy==2.4.6
+pillow==12.3.0
+pyarrow==26.0.1
+transformers==4.51.3
