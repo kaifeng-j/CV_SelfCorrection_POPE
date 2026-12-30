@@ -1,0 +1,22 @@
+{
+  "dev_images": 23,
+  "test_images": 342,
+  "unique_pairs": 571,
+  "invalid_evidence": 1,
+  "conflicts": 114,
+  "no_to_yes": 114,
+  "decisions": {
+    "reject_yes": 41,
+    "accept_yes": 9,
+    "reject_no": 60,
+    "accept_no": 4
+  },
+  "changed_images": 12,
+  "different_predictions": 0,
+  "accuracy_difference_pp_95": [
+    -0.1724,
+    1.9737
+  ],
+  "seed": 42,
+  "repeats": 10000
+}
